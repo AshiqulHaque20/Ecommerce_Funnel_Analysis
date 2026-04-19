@@ -200,7 +200,7 @@ By optimizing the checkout experience and reducing friction, the business can si
 
 ```id="eco1"
 
-Ecommerce\_Funnel\_Analysis/
+Ecommerce_Funnel_Analysis/
 
 │
 
