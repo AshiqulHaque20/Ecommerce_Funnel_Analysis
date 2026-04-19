@@ -1,0 +1,21 @@
+## 🔍 Key Insights
+
+* A strong portion of users show initial interest, with around **24.9% of product viewers adding items to their cart**. This indicates that the products are relevant and attract customer attention.
+
+* However, a major drop-off occurs at the checkout stage, where only **27.8% of users who added items to the cart complete their purchase**. This suggests friction in the final steps of the buying process.
+
+* The overall conversion rate stands at **6.9%**, meaning a large number of users exit the funnel before completing a transaction.
+
+* A significant **72% of users abandon their carts**, highlighting potential issues such as complicated checkout flow, unexpected costs, or lack of trust during payment.
+
+---
+
+## 💡 Business Recommendations
+
+* Simplify the **checkout experience** by reducing the number of steps and making the process more user-friendly.
+
+* Ensure **clear and transparent pricing** to avoid surprises during checkout.
+
+* Offer **fast and convenient payment options** to reduce friction.
+
+* Build customer confidence through **trust signals** such as reviews, ratings, and secure payment indicators.
